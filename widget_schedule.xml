@@ -1,0 +1,19 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:orientation="vertical"
+    android:padding="16dp" android:background="@drawable/widget_bg">
+    <TextView android:id="@+id/widget_date" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="СЕГОДНЯ"
+        android:textColor="#35483A" android:textSize="13sp" android:textStyle="bold"/>
+    <TextView android:id="@+id/widget_title" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="5dp"
+        android:text="Моё расписание" android:textColor="#35483A"
+        android:textSize="20sp" android:textStyle="bold"/>
+    <TextView android:id="@+id/widget_body" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1"
+        android:layout_marginTop="8dp" android:text="Загрузка…"
+        android:textColor="#536657" android:textSize="13sp"/>
+    <TextView android:id="@+id/widget_footer" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="2-я подгруппа · Green Schedule"
+        android:textColor="#89988A" android:textSize="10sp"/>
+</LinearLayout>
